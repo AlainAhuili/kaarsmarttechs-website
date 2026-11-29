@@ -25,7 +25,7 @@ RUN npm ci --omit=dev --ignore-scripts --no-audit --no-fund \
           node_modules/@fontsource/ibm-plex-sans/files out/ibm-plex-sans/
 
 # ---- app: WordPress on PHP-FPM, with WP-CLI for the setup job ------------------------
-FROM php:8.5-fpm-alpine AS app
+FROM php:8.6-fpm-alpine AS app
 # pick up Alpine security fixes published after the base image was built
 RUN apk upgrade --no-cache \
  && apk add --no-cache freetype icu-libs libjpeg-turbo libpng libwebp libzip \
